@@ -3,7 +3,7 @@
   "short_name": "ToDo",
   "description": "ToDoリストと勉強タイマー",
   "lang": "ja",
-  "start_url": "./",
+  "start_url": "todo.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#eef2f7",
